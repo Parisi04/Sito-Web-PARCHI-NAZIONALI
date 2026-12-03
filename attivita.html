@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attività - Parchi d'Italia</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Stile extra per le 4 caselle delle attività -->
+    <style>
+        .attivita-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .attivita-card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 4px;
+            border-top: 6px solid var(--verde-lime);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative; /* Aggiunto per posizionare l'icona */
+        }
+
+        .attivita-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .attivita-card.yellow { border-top-color: var(--giallo); }
+        .attivita-card.purple { border-top-color: var(--viola); }
+        .attivita-card.green { border-top-color: var(--verde-scuro); }
+
+        /* Stile per l'icona in alto a destra */
+        .icona-attivita {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            opacity: 0.8; /* Rende l'icona leggermente sfumata, elegante */
+            transition: opacity 0.3s ease;
+        }
+
+        .attivita-card:hover .icona-attivita {
+            opacity: 1; /* L'icona diventa nera piena al passaggio del mouse */
+        }
+
+        .attivita-card h3 {
+            font-family: var(--font-titoli);
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: var(--testo-scuro);
+            padding-right: 70px; /* Evita che il testo si sovrapponga all'icona */
+        }
+
+        .attivita-card .park-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: var(--testo-grigio);
+            margin-bottom: 20px;
+            display: block;
+            font-family: sans-serif;
+            padding-right: 70px; /* Evita che il testo si sovrapponga all'icona */
+        }
+
+        .attivita-card p {
+            font-size: 15px;
+            color: var(--testo-grigio);
+            line-height: 1.7;
+        }
+
+        @media (max-width: 768px) {
+            .attivita-grid {
+                grid-template-columns: 1fr;
+            }
+            .attivita-card {
+                padding: 30px;
+            }
+            .icona-attivita {
+                top: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+            }
+            .attivita-card h3, .attivita-card .park-label {
+                padding-right: 60px; /* Spazio ridotto per telefoni */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="navbar">
+        <a href="index.html" class="logo-container">
+            <div class="logo-line"></div>
+            <div class="logo-text">
+                <h1>Parchi d'Italia</h1>
+                <span>THE CULTURAL MAGAZINE</span>
+            </div>
+        </a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#parchi">I parchi</a>
+            <a href="flora-fauna.html">Flora e Fauna</a>
+            <a href="attivita.html">Attività</a>
+        </nav>
+        <a href="index.html#parchi" class="btn-header">Esplora i parchi ↗</a>
+    </header>
+
+    <div class="breadcrumb">
+        Home / Attività
+    </div>
+
+    <!-- HERO DELLA PAGINA -->
+    <section class="detail-hero">
+        <p style="font-size: 11px; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; margin-bottom: 10px; font-family: sans-serif;">Esperienze nei territori</p>
+        <h1>Attività all'aria aperta</h1>
+        <div class="subtitle">
+            <p>Avventura, sport e natura</p>
+        </div>
+    </section>
+
+    <!-- INTRODUZIONE E GRIGLIA -->
+    <section class="detail-content" style="display: block;">
+        <div class="section-title" style="margin-bottom: 20px;">
+            <h2>Cosa fare nei<br>quattro parchi.</h2>
+            <p style="font-size: 18px; color: var(--testo-grigio); margin-top: 15px; max-width: 600px;">Ogni parco offre esperienze uniche, pensate per entrare in contatto con la natura e scoprire il territorio in modo attivo e consapevole. Dal brivido dell'adrenalina alla quiete della neve, c'è un'avventura per ogni viaggiatore.</p>
+        </div>
+
+        <div class="attivita-grid">
+            
+            <!-- ATTIVITA' 1 -->
+            <div class="attivita-card">
+                <img src="img/trekking.png" alt="Icona Trekking" class="icona-attivita">
+                <span class="park-label">Parco Nazionale del Gran Paradiso</span>
+                <h3>Trekking con le ciaspole</h3>
+                <p>Quando la neve ricopre le vallate, il parco si trasforma in un paradiso silenzioso e incontaminato. Guidati da esperti accompagnatori, è possibile esplorare i sentieri innevati con le ciaspole ai piedi, camminando lungo distese bianche dove è facile scorgere le tracce di stambecchi, camosci e volpi. Un'esperienza rigenerante che unisce l'aria frizzante dell'alta quota alla bellezza di paesaggi alpini sospesi nel tempo, per concludere la giornata con un pranzo caldo in una tipica baita.</p>
+            </div>
+
+            <!-- ATTIVITA' 2 -->
+            <div class="attivita-card yellow">
+                <img src="img/escursione.png" alt="Icona Vulcano" class="icona-attivita">
+                <span class="park-label">Parco dell'Etna</span>
+                <h3>Escursione sui crateri</h3>
+                <p>Un'avventura geologica unica nel cuore del Mediterraneo. Accompagnati da guide vulcanologiche certificate, si cammina lungo i pendii del vulcano attivo più alto d'Europa, esplorando i crateri laterali spenti e osservando da vicino le colate laviche recenti. Il paesaggio lunare, tra distese di cenere nera e minerali colorati, si alterna a scorci mozzafiato sul mare Ionio. Un viaggio emozionante sulla "Montagna" per comprendere la forza della natura e la resilienza dei territori che la abitano.</p>
+            </div>
+
+            <!-- ATTIVITA' 3 -->
+            <div class="attivita-card green">
+                <img src="img/canoa.png" alt="Icona Rafting" class="icona-attivita">
+                <span class="park-label">Parco Nazionale del Pollino</span>
+                <h3>Rafting sul fiume Lao</h3>
+                <p>Per gli amanti dell'adrenalina e dello sport all'aria aperta, il fiume Lao offre percorsi di rafting spettacolari. Scivolando tra le suggestive gole rocciose del parco, si attraversano rapide emozionanti e specchi d'acqua turchesi, immersi in una natura selvaggia e rigogliosa. Affrontare la corrente permette di scoprire angoli nascosti del canyon, ammirare la vegetazione lussureggiante e avvistare rapaci in volo, in un mix perfetto di avventura, divertimento in gruppo e puro contatto con l'ecosistema fluviale.</p>
+            </div>
+
+            <!-- ATTIVITA' 4 -->
+            <div class="attivita-card purple">
+                <img src="img/arrampicata.png" alt="Icona Arrampicata" class="icona-attivita">
+                <span class="park-label">Dolomiti Bellunesi</span>
+                <h3>Arrampicata e Ferrate</h3>
+                <p>Le pareti rocciose delle Dolomiti sono il sogno proibito di ogni alpinista e appassionato di montagna. Il parco offre una fitta rete di sentieri attrezzati e spettacolari vie ferrate, un tempo utilizzate durante la Grande Guerra, che oggi permettono di raggiungere creste e vette mozzafiato in totale sicurezza. Arrampicando tra le guglie di roccia calcarea, si viene ripagati da panorami a 360 gradi sulle cime patrimonio UNESCO, sospesi tra il silenzio assoluto delle alte quote e il volo libero delle aquile.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BOX DI AVVERTENZA -->
+    <section class="visit-section" style="padding-top: 20px;">
+        <div class="warning-box">
+            <strong>Sicurezza prima di tutto</strong>
+            <p>Prima di intraprendere qualsiasi attività, informati sulle condizioni meteo, noleggia l'attrezzatura adeguata e affidati sempre a guide alpine e accompagnatori certificati. La montagna è un ambiente meraviglioso, ma va affrontato con la giusta preparazione e il massimo rispetto.</p>
+        </div>
+    </section>
+
+    <!-- CTA FINALE -->
+    <section class="cta-section">
+        <div>
+            <p style="font-size: 11px; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; margin-bottom: 10px; font-family: sans-serif;">Scopri i territori</p>
+            <h2>Esplora i parchi d'Italia</h2>
+            <p>Trova l'attività perfetta per la tua prossima avventura.</p>
+        </div>
+        <a href="index.html#parchi" class="btn-lime">Vai ai parchi ↗</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <h2>Parchi d'Italia</h2>
+                <p>Un magazine per esplorare, conoscere e proteggere.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Esplora</h4>
+                <ul>
+                    <li><a href="gran-paradiso.html">Gran Paradiso</a></li>
+                    <li><a href="parco-etna.html">Etna</a></li>
+                    <li><a href="pollino.html">Pollino</a></li>
+                    <li><a href="dolomiti.html">Dolomiti Bellunesi</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Il Magazine</h4>
+                <ul>
+                    <li><a href="index.html">Il progetto</a></li>
+                    <li><a href="flora-fauna.html">Flora e Fauna</a></li>
+                    <li><a href="attivita.html">Attività</a></li>
+                    <li><a href="#">Contatti</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Parchi d'Italia — The Cultural Magazine</p>
+            <div style="display: flex; gap: 20px;">
+                <a href="#">Privacy</a>
+                <a href="#">Accessibilità</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
