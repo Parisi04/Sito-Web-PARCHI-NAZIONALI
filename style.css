@@ -1,0 +1,745 @@
+:root {
+    --bg-color: #f8f8f5;
+    --verde-chiaro: #e6f9b3;
+    --verde-lime: #92d050;
+    --verde-scuro: #057a25;
+    --viola: #d9b3f1;
+    --giallo: #fce84b;
+    --testo-scuro: #1a1a1a;
+    --testo-grigio: #555555;
+    --footer-bg: #132518;
+    
+    /* NUOVI FONT */
+    --font-titoli: 'Fraunces', serif;
+    --font-testo: 'Lora', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-testo);
+    background-color: var(--bg-color);
+    color: var(--testo-scuro);
+    line-height: 1.7; /* Aumentato leggermente per i nuovi font */
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: opacity 0.3s ease;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================================
+   HEADER / NAVBAR
+   ========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-line {
+    width: 4px;
+    height: 40px;
+    background-color: var(--verde-lime);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-text h1 {
+    font-family: var(--font-titoli);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: -5px;
+}
+
+.logo-text span {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--testo-grigio);
+    font-family: sans-serif; /* Usiamo un sans-serif per i dettagli piccoli */
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    font-size: 14px;
+    font-family: sans-serif; /* Menu pulito */
+}
+
+.btn-header {
+    background-color: var(--verde-lime);
+    color: var(--testo-scuro);
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 2px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: sans-serif;
+}
+
+/* =========================================
+   HERO SECTION (HOME)
+   ========================================= */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 80vh;
+}
+
+.hero-text {
+    background-color: var(--verde-chiaro);
+    padding: 10% 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-text h2 {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    font-family: sans-serif;
+}
+
+.hero-text h1 {
+    font-family: var(--font-titoli);
+    font-size: 70px;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.hero-text p {
+    font-size: 18px;
+    max-width: 400px;
+    margin-bottom: 40px;
+    color: var(--testo-grigio);
+}
+
+.btn-dark {
+    background-color: var(--testo-scuro);
+    color: #ffffff;
+    padding: 15px 30px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    width: max-content;
+    font-family: sans-serif;
+}
+
+.hero-image {
+    position: relative;
+    background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 40px;
+}
+
+.hero-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+.hero-image-text {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.hero-image-text h3 {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: sans-serif;
+}
+
+.hero-image-text p {
+    font-family: var(--font-titoli);
+    font-size: 24px;
+}
+
+/* =========================================
+   SEZIONE INTRO
+   ========================================= */
+.intro-section {
+    display: flex;
+    padding: 100px 10%;
+    gap: 50px;
+}
+
+.intro-label {
+    width: 20%;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.intro-text {
+    width: 80%;
+}
+
+.intro-text h2 {
+    font-family: var(--font-titoli);
+    font-size: 40px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.intro-text p {
+    font-size: 18px;
+    color: var(--testo-grigio);
+}
+
+/* =========================================
+   SEZIONE PARCHI (CARDS)
+   ========================================= */
+.parks-section {
+    background-color: var(--verde-scuro);
+    padding: 100px 10%;
+    color: white;
+}
+
+.parks-header {
+    margin-bottom: 60px;
+}
+
+.parks-header h2 {
+    font-family: var(--font-titoli);
+    font-size: 48px;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+.parks-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.park-card {
+    background-color: white;
+    color: var(--testo-scuro);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.park-card:hover {
+    transform: translateY(-10px);
+}
+
+.park-img {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.park-number {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: var(--verde-lime);
+    color: var(--testo-scuro);
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.park-info {
+    padding: 30px;
+    position: relative;
+}
+
+.park-info h3 {
+    font-family: var(--font-titoli);
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.park-info p {
+    color: var(--testo-grigio);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.park-logo {
+    position: absolute;
+    top: -40px;
+    right: 30px;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 10px;
+}
+
+.park-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.park-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.arrow {
+    font-size: 18px;
+}
+
+/* =========================================
+   SEZIONE VIOLA (ETICA)
+   ========================================= */
+.purple-section {
+    background-color: var(--viola);
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.purple-text h2 {
+    font-family: var(--font-titoli);
+    font-size: 48px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.purple-rules {
+    display: flex;
+    flex-direction: column;
+}
+
+.rule {
+    border-top: 1px solid rgba(0,0,0,0.2);
+    padding: 25px 0;
+}
+
+.rule h3 {
+    font-family: var(--font-titoli);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   SEZIONE MAGAZINE
+   ========================================= */
+.magazine-section {
+    padding: 100px 10%;
+}
+
+.magazine-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.mag-card {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 300px;
+}
+
+.mag-card.green { background-color: var(--verde-chiaro); }
+.mag-card.yellow { background-color: var(--giallo); }
+.mag-card.lime { background-color: var(--verde-lime); }
+
+.mag-card h3 {
+    font-family: var(--font-titoli);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.mag-card p {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.mag-card a {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-family: sans-serif;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.site-footer {
+    background-color: var(--footer-bg);
+    color: white;
+    padding: 80px 10% 30px 10%;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.footer-logo h2 {
+    font-family: var(--font-titoli);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.footer-logo p {
+    color: #aaaaaa;
+    font-size: 14px;
+    max-width: 250px;
+}
+
+.footer-links h4 {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: var(--verde-lime);
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-family: sans-serif;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #dddddd;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #888888;
+    font-family: sans-serif;
+}
+
+/* =========================================
+   PAGINE DI DETTAGLIO (PARCHI)
+   ========================================= */
+.breadcrumb {
+    padding: 20px 10%;
+    font-size: 12px;
+    color: var(--testo-grigio);
+    font-family: sans-serif;
+}
+
+.detail-hero {
+    padding: 0 10% 60px 10%;
+}
+
+.detail-hero h1 {
+    font-family: var(--font-titoli);
+    font-size: 80px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.detail-hero .subtitle {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    color: var(--testo-grigio);
+    margin-bottom: 40px;
+}
+
+.detail-image {
+    width: 100%;
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.detail-image-caption {
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+    background-color: var(--verde-lime);
+    padding: 10px 20px;
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.detail-content {
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 50px;
+}
+
+.detail-content .section-title h2 {
+    font-family: var(--font-titoli);
+    font-size: 40px;
+    line-height: 1.1;
+}
+
+.detail-text {
+    font-size: 18px;
+    color: var(--testo-grigio);
+}
+
+.detail-stats {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ddd;
+    padding-top: 30px;
+    margin-top: 60px;
+}
+
+.stat h3 {
+    font-size: 28px;
+    font-weight: 400;
+    font-family: var(--font-titoli);
+}
+
+.stat p {
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--testo-grigio);
+    letter-spacing: 1px;
+    font-family: sans-serif;
+}
+
+/* Sezione 3 Modi */
+.modi-section {
+    background-color: var(--verde-chiaro);
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.modi-image {
+    height: 100%;
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.modi-image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: var(--verde-lime);
+    padding: 10px 20px;
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.modi-content h2 {
+    font-family: var(--font-titoli);
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+.modo-item {
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding: 25px 0;
+    display: flex;
+    gap: 30px;
+}
+
+.modo-item .number {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--testo-grigio);
+    font-family: sans-serif;
+}
+
+.modo-item h3 {
+    font-family: var(--font-titoli);
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.modo-item p {
+    font-size: 14px;
+    color: var(--testo-grigio);
+}
+
+/* Sezione Prima di partire */
+.visit-section {
+    padding: 100px 10%;
+}
+
+.visit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.visit-col h3 {
+    font-family: var(--font-titoli);
+    font-size: 24px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    margin-bottom: 15px;
+}
+
+.visit-col p {
+    font-size: 14px;
+    color: var(--testo-grigio);
+}
+
+.warning-box {
+    background-color: var(--giallo);
+    padding: 20px 30px;
+    margin-top: 60px;
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.warning-box strong {
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-family: sans-serif;
+}
+
+/* Sezione CTA Verde */
+.cta-section {
+    background-color: var(--verde-scuro);
+    padding: 80px 10%;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-section h2 {
+    font-family: var(--font-titoli);
+    font-size: 48px;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.cta-section p {
+    font-size: 18px;
+}
+
+.btn-lime {
+    background-color: var(--verde-lime);
+    color: var(--testo-scuro);
+    padding: 15px 30px;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: sans-serif;
+}
+
+/* =========================================
+   RESPONSIVE (TABLET E MOBILE)
+   ========================================= */
+@media (max-width: 1024px) {
+    .hero, .intro-section, .parks-grid, .purple-section, .magazine-grid, .footer-top, .detail-content, .modi-section, .visit-grid {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .hero-text h1, .detail-hero h1 {
+        font-size: 50px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .modi-image {
+        min-height: 300px;
+        order: -1;
+    }
+
+    .cta-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-text h1, .detail-hero h1 {
+        font-size: 38px;
+    }
+    .detail-hero .subtitle {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .visit-col {
+        margin-bottom: 20px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

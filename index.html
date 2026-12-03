@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parchi d'Italia - The Cultural Magazine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="navbar">
+        <a href="index.html" class="logo-container">
+            <div class="logo-line"></div>
+            <div class="logo-text">
+                <h1>Parchi d'Italia</h1>
+                <span>THE CULTURAL MAGAZINE</span>
+            </div>
+        </a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#parchi">I parchi</a>
+            <a href="flora-fauna.html">Flora e Fauna</a>
+            <a href="attivita.html">Attività</a>
+        </nav>
+        <a href="#parchi" class="btn-header">Esplora i parchi ↗</a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Paesaggi, storie e biodiversità</h2>
+            <h1>L'Italia,<br>secondo natura.</h1>
+            <p>Un viaggio nei parchi italiani, tra vette, vulcani e foreste.<br>Per conoscere i luoghi, ascoltare le storie e attraversarli con cura.</p>
+            <a href="#parchi" class="btn-dark">Trova il tuo paesaggio</a>
+        </div>
+        
+        <!-- ECCO L'IMMAGINE AGGIORNATA -->
+        <div class="hero-image" style="background-image: url('img/Paesaggio.png');">
+            <div class="hero-image-text">
+                <h3>Gran Paradiso</h3>
+                <p>Dove le Alpi diventano selvaggio</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro-section">
+        <div class="intro-label">Il nostro sguardo</div>
+        <div class="intro-text">
+            <h2>Non solo luoghi da visitare.<br>Mondi da conoscere e proteggere.</h2>
+            <p>Biodiversità, paesaggi, tradizioni, natura, cultura.</p>
+        </div>
+    </section>
+
+    <!-- PARCHI (CARDS) -->
+    <section class="parks-section" id="parchi">
+        <div class="parks-header">
+            <h3 style="font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; font-family: sans-serif;">Quattro parchi, mille prospettive</h3>
+            <h2>Scegli da dove partire.</h2>
+            <p>Dalle Alpi alla Sicilia, un patrimonio che cambia a ogni passo.</p>
+        </div>
+
+          <div class="parks-grid">
+            <!-- Card 1: Gran Paradiso -->
+            <a href="gran-paradiso.html" class="park-card">
+                <div class="park-img" style="background-image: url('img/Parco\ Nazionale\ Gran\ Paradiso.png');">
+                    <div class="park-number">01</div>
+                </div>
+                <div class="park-info">
+                    <div class="park-logo">
+                        <img src="img/Gran paradiso.png" alt="Logo Gran Paradiso">
+                    </div>
+                    <p style="font-size: 10px; text-transform: uppercase; font-family: sans-serif;">Valle d'Aosta, Piemonte</p>
+                    <h3>Gran Paradiso</h3>
+                    <p>Tra stambecchi, ghiacciai e silenzi d'alta quota.</p>
+                    <div class="park-footer">
+                        <span>Il primo parco nazionale italiano</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 2: Etna -->
+            <a href="parco-etna.html" class="park-card">
+                <div class="park-img" style="background-image: url('img/Etna\ Parco\ Foto.png');">
+                    <div class="park-number">02</div>
+                </div>
+                <div class="park-info">
+                    <div class="park-logo">
+                        <img src="img/Etna.png" alt="Logo Etna">
+                    </div>
+                    <p style="font-size: 10px; text-transform: uppercase; font-family: sans-serif;">Sicilia</p>
+                    <h3>Parco dell'Etna</h3>
+                    <p>Un paesaggio vivo, scolpito dal fuoco e dal tempo.</p>
+                    <div class="park-footer">
+                        <span>La forza della terra</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 3: Pollino -->
+            <a href="pollino.html" class="park-card">
+                <div class="park-img" style="background-image: url('img/ParcoPollino.png');">
+                    <div class="park-number">03</div>
+                </div>
+                <div class="park-info">
+                    <div class="park-logo">
+                        <img src="img/Pollino.png" alt="Logo Pollino">
+                    </div>
+                    <p style="font-size: 10px; text-transform: uppercase; font-family: sans-serif;">Basilicata, Calabria</p>
+                    <h3>Pollino</h3>
+                    <p>Pini loricati e orizzonti sconfinati nel cuore del Sud.</p>
+                    <div class="park-footer">
+                        <span>La montagna mediterranea</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Card 4: Dolomiti -->
+            <a href="dolomiti.html" class="park-card">
+                <div class="park-img" style="background-image: url('img/DolomitiBellunesi.png');">
+                    <div class="park-number">04</div>
+                </div>
+                <div class="park-info">
+                    <div class="park-logo">
+                        <img src="img/Dolomiti.png" alt="Logo Dolomiti Bellunesi">
+                    </div>
+                    <p style="font-size: 10px; text-transform: uppercase; font-family: sans-serif;">Veneto</p>
+                    <h3>Dolomiti Bellunesi</h3>
+                    <p>Pareti di roccia, acque limpide e una natura appartata.</p>
+                    <div class="park-footer">
+                        <span>Il lato più selvaggio delle Dolomiti</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- SEZIONE VIOLA -->
+    <section class="purple-section">
+        <div class="purple-text">
+            <p style="font-size: 11px; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; font-family: sans-serif;">Il viaggio comincia dall'attenzione</p>
+            <h2>Entra piano.<br>Guarda più lontano.</h2>
+            <p style="margin-bottom: 30px;">Un parco non è un semplice destinazione. È un equilibrio di vita, comunità e paesaggi di cui diventare ospiti consapevoli.</p>
+            <a href="#" class="btn-dark">Il nostro modo di esplorare ↗</a>
+        </div>
+        <div class="purple-rules">
+            <div class="rule">
+                <h3>Segui i sentieri</h3>
+                <p>Resta sui percorsi segnalati e rispetta gli ambienti che attraversi.</p>
+            </div>
+            <div class="rule">
+                <h3>Lascia spazio alla natura</h3>
+                <p>Osserva gli animali da lontano. Non raccogliere fiori, piante o rocce.</p>
+            </div>
+            <div class="rule">
+                <h3>Porta via solo ricordi</h3>
+                <p>Riduci i rifiuti, scegli una borraccia e sostieni le comunità locali.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEZIONE MAGAZINE -->
+    <section class="magazine-section">
+        <p style="font-size: 11px; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; font-family: sans-serif;">Dal nostro taccuino</p>
+        <h2 style="font-family: var(--font-titoli); font-size: 48px; margin-top: 10px;">La natura ha molto da raccontare.</h2>
+        
+        <div class="magazine-grid">
+            <div class="mag-card green">
+                <div>
+                    <p style="font-size: 10px; text-transform: uppercase; font-weight: 600; font-family: sans-serif;">Biodiversità</p>
+                    <h3>Ogni specie è<br>parte del paesaggio.</h3>
+                    <p>Dagli stambecchi ai pini loricati: imparare a riconoscere la vita dei parchi.</p>
+                </div>
+            </div>
+            <div class="mag-card yellow">
+                <div>
+                    <p style="font-size: 10px; text-transform: uppercase; font-weight: 600; font-family: sans-serif;">Territorio</p>
+                    <h3>I parchi sono anche<br>le persone che li abitano.</h3>
+                    <p>Borghi, gesti e saperi: il patrimonio culturale delle aree protette.</p>
+                </div>
+            </div>
+            <div class="mag-card lime">
+                <div>
+                    <p style="font-size: 10px; text-transform: uppercase; font-weight: 600; font-family: sans-serif;">Viaggiare consapevoli</p>
+                    <h3>Il passo giusto<br>è quello più leggero.</h3>
+                    <p>Piccole scelte per vivere la montagna e i suoi sentieri con rispetto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <h2>Parchi d'Italia</h2>
+                <p>Un magazine per esplorare, conoscere e proteggere.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Esplora</h4>
+                <ul>
+                    <li><a href="gran-paradiso.html">Gran Paradiso</a></li>
+                    <li><a href="parco-etna.html">Etna</a></li>
+                    <li><a href="pollino.html">Pollino</a></li>
+                    <li><a href="dolomiti.html">Dolomiti Bellunesi</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Il Magazine</h4>
+                <ul>
+                    <li><a href="index.html">Il progetto</a></li>
+                    <li><a href="flora-fauna.html">Flora e Fauna</a></li>
+                    <li><a href="attivita.html">Attività</a></li>
+                    <li><a href="#">Contatti</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; margin-bottom: 30px;">
+            <h2 style="font-family: var(--font-titoli); font-size: 36px; color: white; font-weight: 400;">La prossima scoperta ti aspetta, fuori.</h2>
+        </div>
+        <div class="footer-bottom">
+            <p>© Parchi d'Italia — The Cultural Magazine</p>
+            <div style="display: flex; gap: 20px;">
+                <a href="#">Privacy</a>
+                <a href="#">Accessibilità</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
